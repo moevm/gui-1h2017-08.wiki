@@ -24,3 +24,7 @@ Welcome to the Labyrinth <gui-1h2017-08> wiki!
 Архитектура:
 ![](https://pp.userapi.com/c836121/v836121668/24393/zlvXz440Qcc.jpg)
 
+**Дополнительно**
+Генерация лабиринта основана на бектрекинге. Описание алгоритма: https://habrahabr.ru/post/262345/
+
+
